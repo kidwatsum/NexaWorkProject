@@ -1,0 +1,20 @@
+:root{
+
+        --sidebar-bg-primary: #f7faff;
+        --sidebar-border-color: #00000014;
+        --primary-background-color: #ffffff;
+        --secondary-background-color: #0b2540;
+        --main-content-bg-color: #f1f5f9;
+        --brand-dark-blue-color: #08315b;
+        --section-title-color: #6b7280;
+        --brand-blue-color: #0a66ff;
+        --filter-not-active-bg-color: #eaf2ff;
+        --filter-active-color: rgba(255, 255, 255, 0.2);
+        --btn-secondary-hover-bg-color: #f4f8fc;
+        --btn-primary-hover-bg-color: #0059e6;
+        --modal-error-color: #8b1d1d;
+        --modal-error-border-color: rgba(139, 29, 29, 0.2);
+        --modal-bg-color: rgba(15, 23, 42, 0.48);
+
+
+}
