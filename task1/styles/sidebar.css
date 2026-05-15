@@ -1,0 +1,132 @@
+/*==========SIDEBAR-HEADER==========*/
+@media (min-width: 375px) {
+    .sidebar {
+        display: flex;
+        flex-direction: column;
+        width: 260px;
+        background-color: var(--primary-background-color);
+
+    }
+    .filter-list {
+        display: flex;
+        flex-direction: row;
+        gap: 4px;
+    }
+    .section-title {
+        font-size: 0;
+    }
+    .filter-item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 12px;
+        border-radius: 6px;
+        color: var(--brand-dark-blue-color);
+        font-size: 14px;
+        font-weight: 500;
+        cursor: pointer;
+    }
+}
+
+@media (min-width: 768px) {
+    .section-title {
+        font-size: 0;
+    }
+
+}
+
+@media (min-width: 1440px) {
+    .sidebar {
+        display: flex;
+        flex-direction: column;
+        width: 260px;
+        background-color: var(--sidebar-bg-primary);
+        border-right: 1px solid var(--sidebar-border-color);
+    }
+    .filter-list {
+        flex-direction: column;
+    }
+    .section-title {
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--section-title-color);
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        margin-bottom: 12px;
+        padding-left: 12px;
+    }
+
+}
+
+.brand-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 72px;
+    padding: 0 24px;
+    border-bottom: 1px solid var(--sidebar-border-color);
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    background-color: var(--brand-blue-color);
+    border-radius: 6px;
+}
+
+.brand-logo-inside {
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.brand-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--brand-dark-blue-color);
+    letter-spacing: -0.02em;
+}
+
+/*==========SIDEBAR-SECTION==========*/
+
+.sidebar-section {
+    padding: 24px 16px;
+}
+
+.filter-item.active {
+    background-color: var(--brand-blue-color);
+    color: var(--primary-background-color);
+}
+
+.filter-item:not(.active) .filter-count {
+    background-color: var(--filter-not-active-bg-color);
+    color: var(--brand-dark-blue-color);
+}
+
+.filter-item.active .filter-count {
+    background-color: var(--filter-active-color);
+    color: var(--primary-background-color);
+}
+.filter-count {
+    font-size: 12px;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-weight: 600;
+}
+.filter-item-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.filter-item-left-content {
+    width: 18px;
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
